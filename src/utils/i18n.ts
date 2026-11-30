@@ -1,0 +1,180 @@
+import type { Language } from '../types/roomsync';
+
+export const VI_DICT: Record<string, string> = {
+  'login.subtitle': 'Ứng dụng thị giác máy tính xây dựng hệ thống phát hiện và cảnh báo các vi phạm trong nhà trường qua hệ thống camera an ninh',
+  'login.zeroNetBadge': 'Xác thực SHA-256 Không Mạng · Bộ nhớ tạm',
+  'login.tabStandard': 'Giáo viên & Quản trị',
+  'login.tabProctor': 'Giám thị tạm thời',
+  'login.usernameLabel': 'Tên đăng nhập',
+  'login.usernamePlaceholder': 'vd: devadmin hoặc teacher.minh',
+  'login.passwordLabel': 'Mật khẩu cục bộ',
+  'login.passwordPlaceholder': 'Nhập mật khẩu xác thực cục bộ',
+  'login.volatileNotice':
+    'Không có "Ghi nhớ đăng nhập": Tải lại hoặc đóng tab sẽ đăng xuất ngay lập tức.',
+  'login.signInBtn': 'Xác thực & Vào hệ thống',
+  'login.proctorTitle': 'Mã truy cập nhanh cho Giám thị khách',
+  'login.proctorDesc':
+    'Nhập mã giám thị giới hạn thời gian do quản trị viên cấp. Hệ thống sẽ tự động khóa khi hết ca thi.',
+  'login.proctorCodeLabel': 'Mã Giám Thị Tạm Thời',
+  'login.proctorCodePlaceholder': 'vd: EXAM-ROOM-A1',
+  'login.proctorBtn': 'Bắt đầu phiên coi thi có thời hạn',
+  'login.quickFill': 'Tài khoản kiểm thử cục bộ',
+  'login.errInvalid': 'Thông tin đăng nhập không hợp lệ (xác thực cục bộ thất bại).',
+  'login.errProctor': 'Mã giám thị tạm thời không hợp lệ hoặc đã hết hạn.',
+  'login.expiredLock': 'Đã hết thời gian ca thi tạm thời. Màn hình đã tự động khóa.',
+  'login.rebootLock': 'RoomSync OS đã khởi động lại. Phiên làm việc tạm thời đã được xóa.',
+
+  'nav.dashboard': 'Bảng điều khiển',
+  'nav.management': 'Quản lý hệ thống',
+  'nav.managementMenu': 'Danh mục Quản lý',
+  'nav.manageAccounts': 'Quản lý tài khoản',
+  'nav.manageAccountsSub': 'Phân quyền & cấp mã giám thị',
+  'nav.manageStudents': 'Quản lý sinh viên',
+  'nav.manageStudentsSub': '560+ hồ sơ & sơ đồ chỗ ngồi',
+  'nav.manageCameras': 'Quản lý camera',
+  'nav.manageCamerasSub': 'Luồng video, kết nối & vùng ROI',
+  'nav.notifications': 'Thông báo & Báo cáo',
+  'nav.lockSession': 'Khóa & Đăng xuất',
+
+  'topbar.slotEnds': 'Hết ca:',
+  'topbar.autoAlert': 'Cảnh báo tự động',
+  'topbar.toggleTheme': 'Chuyển giao diện Sáng / Tối',
+  'topbar.osConsole': 'OS Console',
+
+  'view.dashboard.title': 'Bảng điều khiển',
+  'view.dashboard.sub': 'Theo dõi trực tiếp phòng thi, bật/tắt AI và vùng quan tâm ROI',
+  'view.manage-accounts.title': 'Quản lý tài khoản',
+  'view.manage-accounts.sub': 'Tài khoản cục bộ, phân quyền giáo viên & mã giám thị tạm thời',
+  'view.manage-students.title': 'Quản lý sinh viên',
+  'view.manage-students.sub': 'Danh sách ảo hóa mượt mà 60fps & sơ đồ chỗ ngồi',
+  'view.manage-cameras.title': 'Quản lý camera',
+  'view.manage-cameras.sub': 'Cấu hình luồng camera, kiểm tra kết nối & vẽ đa giác ROI',
+  'view.notifications.title': 'Thông báo & Báo cáo giáo viên',
+  'view.notifications.sub': 'Cảnh báo leo thang & gửi báo cáo dễ hiểu cho giáo viên',
+
+  'dash.kpiCameras': 'Camera hoạt động',
+  'dash.liveBadge': 'Trực tiếp',
+  'dash.kpiStudents': 'Sinh viên đang thi',
+  'dash.activeTerm': 'Kỳ thi giữa kỳ',
+  'dash.kpiAI': 'Nút AI đang bật',
+  'dash.kpiWarnings': 'Phòng có cảnh báo',
+  'dash.escLabel': 'Mức 1–3',
+  'dash.liveGridTitle': 'Giám sát phòng thi trực tiếp',
+  'dash.filterAll': 'Tất cả phòng thi',
+  'dash.filterFlagged': 'Chỉ phòng có cảnh báo (Mức 1–3)',
+  'dash.filterClear': 'Phòng an toàn (Mức 0)',
+  'dash.autoAlertToggle': 'Cảnh báo tự động',
+  'dash.resetAll': 'Đặt lại tất cả về Mức 0',
+  'dash.aiOn': 'AI: BẬT',
+  'dash.aiOff': 'AI: TẮT',
+  'dash.roiOn': 'ROI: BẬT',
+  'dash.roiOff': 'ROI: TẮT',
+  'dash.escalate': 'Tăng mức',
+  'dash.resetWarn': 'Về Mức 0',
+  'dash.sendReport': 'Gửi báo cáo',
+  'dash.studentsCount': '{n} sinh viên',
+  'dash.emptyFilter': 'Không có phòng thi nào khớp bộ lọc cảnh báo hiện tại.',
+
+  'warn.0': 'Mức 0 · An toàn',
+  'warn.1': 'Mức 1 · Bất thường nhẹ',
+  'warn.2': 'Mức 2 · Lặp lại dấu hiệu',
+  'warn.3': 'Mức 3 · Nghiêm trọng',
+
+  'acc.registryTitle': 'Danh sách tài khoản mã hóa cục bộ',
+  'acc.registrySub': 'Băm SHA-256 kèm salt trực tiếp trên trình duyệt — không gửi yêu cầu mạng.',
+  'acc.rootProtected': 'Khóa Root',
+  'acc.colUser': 'Tài khoản',
+  'acc.colRole': 'Vai trò',
+  'acc.colDigest': 'Mã băm SHA-256',
+  'acc.colStatus': 'Chính sách',
+  'acc.teacherPermsTitle': 'Phân quyền Giáo viên',
+  'acc.teacherPermsSub': 'Cấu hình quyền thao tác của giáo viên khi giám sát kỳ thi.',
+  'acc.proctorGenTitle': 'Tạo mã Giám thị tạm thời',
+  'acc.proctorGenSub': 'Cấp mã dùng theo ca thi cho giám thị coi thi thay hoặc khách mời.',
+  'acc.roomScope': 'Phạm vi phòng thi',
+  'acc.duration': 'Thời hạn ca thi',
+  'acc.generateBtn': 'Tạo mã tạm thời',
+  'acc.newCodeReady': 'Mã giám thị tạm thời mới:',
+  'acc.activePasses': 'Danh sách mã đã cấp (RAM tạm thời)',
+  'acc.colCodeHint': 'Mã truy cập',
+  'acc.colScope': 'Phạm vi',
+  'acc.colTTL': 'Thời lượng',
+  'acc.colAction': 'Thao tác',
+
+  'stu.title': 'Danh sách sinh viên (Ảo hóa 60fps)',
+  'stu.searchPlaceholder': 'Tìm theo MSSV, họ tên hoặc số ghế...',
+  'stu.allRooms': 'Tất cả phòng',
+  'stu.allStatuses': 'Mọi trạng thái',
+  'stu.statusPresent': 'Có mặt',
+  'stu.statusFlagged': 'Cần lưu ý',
+  'stu.statusAbsent': 'Vắng mặt',
+  'stu.colName': 'Họ và tên',
+  'stu.colRoom': 'Phòng',
+  'stu.colSeat': 'Ghế',
+  'stu.colStatus': 'Trạng thái',
+  'stu.seatMapTitle': 'Sơ đồ chỗ ngồi phòng thi',
+  'stu.seatMapSub': 'Nhấn vào sinh viên hoặc ô ghế để xem chi tiết vị trí.',
+  'stu.lectern': 'Bàn giám thị / Góc camera trước',
+  'stu.emptyRoster': 'Không có sinh viên nào khớp tiêu chí tìm kiếm.',
+
+  'cam.listTitle': 'Danh sách luồng Camera',
+  'cam.listSub': 'Chọn camera để kiểm tra kết nối hoặc vẽ vùng quan tâm ROI.',
+  'cam.addTitle': 'Thêm luồng Camera mới',
+  'cam.roomCode': 'Mã phòng',
+  'cam.roomLabel': 'Tên phòng học',
+  'cam.rtspUrl': 'Đường dẫn luồng (RTSP / WebRTC)',
+  'cam.addBtn': 'Thêm Camera',
+  'cam.testHealth': 'Kiểm tra kết nối',
+  'cam.restartFeed': 'Khởi động lại luồng',
+  'cam.roiEditMode': 'Chế độ vẽ đa giác ROI',
+  'cam.presetRoi': 'Thêm ROI mẫu',
+  'cam.clearRoi': 'Xóa vùng ROI',
+  'cam.saveRoi': 'Lưu vùng ROI',
+  'cam.roiInstructions':
+    'Nhấn trực tiếp lên khung hình để tạo đa giác bao quanh bàn sinh viên, hoặc kéo thả các đỉnh để tinh chỉnh vùng AI theo dõi.',
+
+  'notif.autoAlertTitle': 'Chế độ Cảnh báo tự động & Leo thang',
+  'notif.autoAlertDesc':
+    'Khi bật, phòng nào chạm Mức cảnh báo 3 (Nghiêm trọng) sẽ tự động chụp ảnh màn hình và gửi bản tóm tắt dễ hiểu cho giáo viên.',
+  'notif.autoAlertSwitch': 'Cảnh báo tự động',
+  'notif.escalationTitle': 'Điều khiển mức cảnh báo phòng (0 → 3)',
+  'notif.escalationSub':
+    'Mặc định Mức 0 (An toàn). Thử tăng mức để kiểm tra cảnh báo tự động hoặc đặt lại.',
+  'notif.composerTitle': 'Soạn bản tóm tắt gửi Giáo viên',
+  'notif.composerSub': 'Ngôn ngữ thân thiện, rõ ràng, không chứa thuật ngữ kỹ thuật.',
+  'notif.noteLabel': 'Ghi chú thêm cho giáo viên (tùy chọn)',
+  'notif.notePlaceholder': 'vd: Đã nhắc nhở sinh viên ghế B3 tập trung vào bài làm.',
+  'notif.sendBtn': 'Gửi tóm tắt cho Giáo viên',
+  'notif.printBtn': 'In / Lưu báo cáo',
+  'notif.historyTitle': 'Lịch sử báo cáo đã gửi',
+  'notif.historySub': 'Nhật ký báo cáo thủ công và báo cáo tự động khi chạm Mức 3.',
+  'notif.emptyReports':
+    'Chưa có báo cáo nào được gửi. Hãy tăng mức cảnh báo lên Mức 3 (khi bật Cảnh báo tự động) hoặc gửi báo cáo thủ công.',
+
+  'console.hint': 'Bảng điều khiển quản trị nhanh — nhấn Ctrl+` để đóng/mở, Tab để gợi ý lệnh',
+  'console.clear': 'Xóa màn hình',
+  'console.placeholder':
+    'Nhập lệnh (vd: help, cam restart CAM-101, room warn R101 3, sys reboot)...',
+  'common.copy': 'Sao chép',
+  'common.revoke': 'Thu hồi',
+  'common.on': 'BẬT',
+  'common.off': 'TẮT',
+};
+
+export const DICT: Record<Language, Record<string, string>> = {
+  vi: VI_DICT,
+};
+
+export function translate(
+  _lang: Language,
+  key: string,
+  params?: Record<string, string | number>,
+): string {
+  let str = VI_DICT[key] ?? key;
+  if (params) {
+    for (const [k, v] of Object.entries(params)) {
+      str = str.replace(new RegExp(`\\{${k}\\}`, 'g'), String(v));
+    }
+  }
+  return str;
+}

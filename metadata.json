@@ -1,0 +1,6 @@
+{
+  "name": "Hệ thống giám sát học đường thông minh",
+  "description": "Ứng dụng thị giác máy tính xây dựng hệ thống phát hiện và cảnh báo các vi phạm trong nhà trường qua hệ thống camera an ninh",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
